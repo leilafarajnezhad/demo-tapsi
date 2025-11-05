@@ -1077,6 +1077,9 @@ textarea {
     display: inline-block;
 }
 
+
+
+
 .select-type {
     display: flex;
     justify-content: space-between;
@@ -1085,9 +1088,9 @@ textarea {
 }
 .select-control input[type="radio"]{
     display: none;
-    
 
 }
+
 .select-control {
     cursor: pointer;
     flex-grow: 1;
